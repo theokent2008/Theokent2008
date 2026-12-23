@@ -20,15 +20,3 @@ A project to build affordable AI-integrated automation cells for factories, offe
 ### 3D printing and robotics
 3D design and printing, including Scout S270, a 3D-printed robot project.
 
-
-
-
-
-
-
-
-
-
-
-
-
