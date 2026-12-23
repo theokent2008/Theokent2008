@@ -1,16 +1,34 @@
-## Hi there 👋
+# Theo Kent
 
-<!--
-**theokent2008/Theokent2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of Rankwell, a local SEO service for UK trades and small businesses.
 
-Here are some ideas to get you started:
+Based in Oxfordshire, UK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Work
+
+### Rankwell
+Local SEO for UK trades and service businesses. Rankwell checks a website, suggests fixes, and makes the approved changes. The customer approves every change before it goes live.
+
+[www.rankwellseo.co.uk](https://www.rankwellseo.co.uk/)
+
+### Glowkeep
+An e-commerce business on Shopify, including creator partnerships.
+
+### TerraXSI
+A project to build affordable AI-integrated automation cells for factories, offered as a rental.
+
+### 3D printing and robotics
+3D design and printing, including Scout S270, a 3D-printed robot project.
+
+
+
+
+
+
+
+
+
+
+
+
+
